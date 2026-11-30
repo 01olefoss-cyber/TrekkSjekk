@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abonnementsapp uten bankkobling: slik virker TrekkSjekk | TrekkSjekk</title>
+<meta name="description" content="Ja, det finnes. TrekkSjekk er en norsk abonnementsapp uten bankkobling og uten konto. Legg inn selv eller les en kontoutskrift lokalt på telefonen.">
+<link rel="canonical" href="https://trekksjekk.no/uten-bankkobling/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="nb_NO">
+<meta property="og:site_name" content="TrekkSjekk">
+<meta property="og:title" content="Abonnementsapp uten bankkobling: slik virker TrekkSjekk | TrekkSjekk">
+<meta property="og:description" content="Ja, det finnes. TrekkSjekk er en norsk abonnementsapp uten bankkobling og uten konto. Legg inn selv eller les en kontoutskrift lokalt på telefonen.">
+<meta property="og:url" content="https://trekksjekk.no/uten-bankkobling/">
+<meta property="og:image" content="https://trekksjekk.no/bilder/ikon-512.png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#FBFAFC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15131B" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="/bilder/ikon-64.png">
+<link rel="apple-touch-icon" href="/bilder/ikon-180.png">
+<link rel="preload" href="/fonter/poppins-bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/fonter/poppins-regular.woff" as="font" type="font/woff" crossorigin>
+<style>
+@font-face{font-family:"Poppins";src:url("/fonter/poppins-regular.woff") format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:"Poppins";src:url("/fonter/poppins-medium.woff") format("woff");font-weight:500 600;font-display:swap}
+@font-face{font-family:"Poppins";src:url("/fonter/poppins-bold.woff") format("woff");font-weight:700 800;font-display:swap}
+</style>
+<style>
+:root {
+  --ground: #F3F5FA; --surface: #FFFFFF; --ink: #0D1326; --muted: #566079;
+  --accent: #1E3A8A; --hairline: #E1E6F0; --flag: #EBEEF6; --green: #15803D;
+  --sans: "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ground: #080D1F; --surface: #111934; --ink: #EEF1F8; --muted: #A1A9BE;
+    --accent: #9DB4FF; --hairline: #212B4A; --flag: #172040; --green: #4ADE80;
+  }
+}
+:root[data-theme="dark"] {
+  --ground: #080D1F; --surface: #111934; --ink: #EEF1F8; --muted: #A1A9BE;
+  --accent: #9DB4FF; --hairline: #212B4A; --flag: #172040; --green: #4ADE80;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--ground); color: var(--ink);
+  font-family: var(--sans); font-size: 16px; line-height: 1.62;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--accent); }
+.page { max-width: 46rem; margin: 0 auto; padding: 56px 16px 72px; }
+.eyebrow {
+  font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--accent); margin: 0 0 18px; font-weight: 600;
+}
+h1 {
+  font-weight: 700; font-size: clamp(2rem, 6vw, 2.8rem); line-height: 1.1;
+  letter-spacing: -0.015em; text-wrap: balance; margin: 0 0 18px;
+}
+h2 { font-size: 1.3rem; font-weight: 700; line-height: 1.25; margin: 0 0 12px; }
+.lead { font-size: 1.12rem; color: var(--muted); max-width: 36rem; margin: 0 0 32px; }
+section { margin: 0 0 40px; }
+.facts {
+  margin: 0 0 44px; border-top: 1px solid var(--hairline);
+}
+.facts div {
+  display: grid; grid-template-columns: 9rem 1fr; gap: 0 1.2rem;
+  padding: 14px 0; border-bottom: 1px solid var(--hairline);
+}
+.facts dt { font-weight: 600; color: var(--muted); font-size: 0.9rem; padding-top: 1px; }
+.facts dd { margin: 0; }
+@media (max-width: 520px) {
+  .facts div { grid-template-columns: 1fr; gap: 2px; }
+}
+.steps { padding-left: 1.3rem; display: flex; flex-direction: column; gap: 8px; max-width: 36rem; }
+.steps li::marker { color: var(--accent); font-weight: 700; }
+.note {
+  background: var(--flag); border-left: 3px solid var(--accent); padding: 20px 22px;
+}
+.note h2 { font-size: 1.05rem; }
+.note p { margin: 0 0 10px; }
+.note ol { margin: 0; padding-left: 1.2rem; }
+.cta {
+  border: 1px solid var(--hairline); background: var(--surface);
+  border-radius: 14px; padding: 22px 22px 8px;
+}
+.cta p { margin: 0 0 14px; }
+.cta .button { margin: 0 8px 8px 0; }
+.button {
+  display: inline-block; background: var(--accent); color: #fff;
+  padding: 10px 18px; border-radius: 10px; font-weight: 700; text-decoration: none;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .button { color: #080D1F; } }
+:root[data-theme="dark"] .button { color: #080D1F; }
+.source { font-size: 0.85rem; color: var(--muted); }
+.table-wrap { overflow-x: auto; margin: 0 0 44px; }
+table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+th, td { text-align: left; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--hairline); vertical-align: top; }
+th { font-size: 0.8rem; color: var(--muted); font-weight: 600; }
+footer {
+  margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--hairline);
+  font-size: 0.8rem; color: var(--muted);
+}
+.jump { font-weight: 600; line-height: 2; margin: 0 0 8px; }
+section h2 { scroll-margin-top: 16px; }
+.faq h3 { font-size: 1.02rem; font-weight: 700; margin: 22px 0 4px; }
+.faq p { margin: 0; max-width: 36rem; }
+.meta { font-size: 0.85rem; color: var(--muted); margin: -6px 0 24px; }
+.short { background: var(--flag); border-left: 3px solid var(--accent); padding: 18px 20px; margin-bottom: 36px; }
+.short h2 { font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin: 0 0 6px; }
+.short p { margin: 0; font-size: 1.05rem; }
+.tittel { display: flex; align-items: center; gap: 14px; margin: 0 0 18px; }
+.tittel h1 { margin: 0; }
+.logo { border-radius: 22%; flex: none; object-fit: cover; background: #fff; box-shadow: 0 0 0 1px var(--hairline); }
+.bokstav { display: inline-flex; align-items: center; justify-content: center; color: #fff; font-weight: 800; font-size: 0.95em; box-shadow: none; }
+.tittel .bokstav { font-size: 1.5rem; }
+.navn { display: inline-flex; align-items: center; gap: 10px; }
+.sok { position: sticky; top: 0; z-index: 2; background: var(--ground); padding: 10px 0; margin: 0 0 8px; }
+.sok input {
+  width: 100%; font: inherit; font-size: 16px; padding: 12px 14px; border-radius: 12px;
+  border: 1px solid var(--hairline); background: var(--surface); color: var(--ink);
+}
+.sok input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+tr[hidden], section[hidden] { display: none; }
+.source a { overflow-wrap: anywhere; }
+.steps a, p a, .faq p { overflow-wrap: anywhere; }
+
+/* Brødsmuler og beslektede guider */
+.crumbs { font-size: 14px; color: var(--muted); margin: 0 0 18px; }
+.crumbs a { color: var(--muted); text-decoration: none; }
+.crumbs a:hover { color: var(--ink); text-decoration: underline; }
+.related ul { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 6px; }
+.related li a { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 1px solid var(--hairline); border-radius: 12px; color: var(--ink); text-decoration: none; background: var(--surface); }
+.related li a:hover { border-color: var(--accent); }
+.related .logo { width: 24px; height: 24px; border-radius: 7px; font-size: 12px; }
+
+/* Priser og studentrabatter */
+.tj-gruppe { margin: 0 0 44px; }
+.tj-gruppe h2 { font-size: 1.5rem; letter-spacing: -0.02em; margin: 0; }
+details.tj-gruppe { border-top: 1px solid var(--hairline); margin: 0; }
+details.tj-gruppe:last-of-type { border-bottom: 1px solid var(--hairline); margin-bottom: 44px; }
+details.tj-gruppe > summary { list-style: none; cursor: pointer; display: flex; align-items: baseline; gap: 12px; padding: 18px 0; scroll-margin-top: 80px; }
+details.tj-gruppe > summary::-webkit-details-marker { display: none; }
+details.tj-gruppe > summary::after { content: "+"; margin-left: auto; font-size: 1.5rem; line-height: 1; color: var(--muted); transition: transform .2s; }
+details.tj-gruppe[open] > summary::after { transform: rotate(45deg); }
+.antall { font-size: 0.85rem; color: var(--muted); }
+details[hidden] { display: none; }
+.tj { padding: 20px 0; border-bottom: 1px solid var(--hairline); }
+.tj[hidden] { display: none; }
+.tj-hode { display: flex; align-items: center; gap: 12px; }
+.tj-hode h3 { margin: 0; font-size: 1.08rem; letter-spacing: -0.01em; }
+.tj-lenke, .spar { margin-left: auto; font-size: 0.85rem; white-space: nowrap; }
+.tj-lenke { font-weight: 600; text-decoration: none; }
+.tj-lenke:hover { text-decoration: underline; }
+.spar { font-weight: 700; color: var(--green); background: var(--flag); padding: 3px 10px; border-radius: 999px; }
+.priser { margin: 10px 0 8px; font-size: 0.95rem; }
+.priser th, .priser td { border: 0; padding: 7px 0; vertical-align: top; }
+.priser tr + tr th, .priser tr + tr td { border-top: 1px dashed var(--hairline); }
+.priser th { font-size: 0.95rem; font-weight: 500; color: var(--ink); padding-right: 16px; }
+.priser th small { display: block; font-size: 0.78rem; font-weight: 400; color: var(--muted); }
+.priser td { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.priser td.tekst { white-space: normal; font-weight: 500; }
+.valuta { white-space: normal; }
+.valuta { display: block; font-size: 0.75rem; font-weight: 400; color: var(--muted); }
+.tilbud { font-weight: 700; font-size: 1.05rem; margin: 10px 0 2px; }
+.tilbud-tekst { margin: 0 0 6px; max-width: 38rem; }
+.tj .source { margin: 4px 0 0; }
+@media (max-width: 520px) {
+  .tj-hode { flex-wrap: wrap; }
+  .spar { margin-left: 48px; }
+}
+
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "TrekkSjekk", "item": "https://trekksjekk.no/"}, {"@type": "ListItem", "position": 2, "name": "Uten bankkobling", "item": "https://trekksjekk.no/uten-bankkobling/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Finnes det en abonnementsapp uten bankkobling?", "inLanguage": "nb-NO", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "mainEntityOfPage": "https://trekksjekk.no/uten-bankkobling/", "author": {"@type": "Person", "name": "Ole André Foss"}, "publisher": {"@type": "Organization", "name": "TrekkSjekk Foss", "url": "https://trekksjekk.no/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Finnes det en abonnementsapp uten bankkobling?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. TrekkSjekk er en norsk abonnementsapp for iPhone og Android uten bankkobling. Du logger aldri inn i banken gjennom appen og lager ingen konto. Du legger inn abonnementene selv, eller velger en kontoutskrift du har lastet ned fra nettbanken som CSV eller PDF. Fila leses på telefonen og slettes etterpå, og abonnementene lagres bare på telefonen din. Appen viser hva du betaler i måneden og i året, varsler deg før trekk og viser siste dag du kan si opp."}}, {"@type": "Question", "name": "Må jeg logge inn med BankID for å bruke TrekkSjekk?", "acceptedAnswer": {"@type": "Answer", "text": "Nei. TrekkSjekk ber aldri om innlogging i banken og har ingen bankkobling. Vil du at appen skal finne trekkene for deg, laster du ned kontoutskriften fra nettbanken selv og velger fila i appen."}}, {"@type": "Question", "name": "Hvordan finner TrekkSjekk abonnementene uten tilgang til banken?", "acceptedAnswer": {"@type": "Answer", "text": "Du velger en kontoutskrift (CSV eller PDF) fra nettbanken. Appen leser dato, tekst og beløp på telefonen og viser det som ser ut som faste trekk. Du huker av de du vil ha med. Du kan også legge inn abonnementene selv."}}, {"@type": "Question", "name": "Hva lagrer TrekkSjekk om meg?", "acceptedAnswer": {"@type": "Answer", "text": "Abonnementene du legger inn, lagres i appens eget område på telefonen. Det finnes ingen brukerkonto, og abonnementene sendes ikke til TrekkSjekk. Innholdet i kontoutskriften lagres ikke, og kontonummer, saldo og navn i fila brukes ikke til noe."}}, {"@type": "Question", "name": "Hva er ulempen med en app uten bankkobling?", "acceptedAnswer": {"@type": "Answer", "text": "Nye abonnementer dukker ikke opp av seg selv. Du legger dem inn når du tegner dem, eller leser inn en ny kontoutskrift av og til, for eksempel hver tredje måned."}}, {"@type": "Question", "name": "Kan TrekkSjekk si opp abonnementer for meg?", "acceptedAnswer": {"@type": "Answer", "text": "Nei. TrekkSjekk sier aldri opp noe på egen hånd. Appen viser siste dag du kan si opp, og viser veien til siden der du sier opp hos tjenesten."}}]}</script>
+</head>
+<body>
+<div class="page">
+
+  <nav class="crumbs" aria-label="Du er her"><a href="/">TrekkSjekk</a> › Uten bankkobling</nav>
+  <p class="eyebrow">Personvern</p>
+  <h1>Finnes det en abonnementsapp uten bankkobling?</h1>
+
+  <div class="short">
+    <h2>Kort svar</h2>
+    <p>Ja. TrekkSjekk er en norsk abonnementsapp for iPhone og Android uten bankkobling. Du logger aldri inn i banken gjennom appen og lager ingen konto. Du legger inn abonnementene selv, eller velger en kontoutskrift du har lastet ned fra nettbanken som CSV eller PDF. Fila leses på telefonen og slettes etterpå, og abonnementene lagres bare på telefonen din. Appen viser hva du betaler i måneden og i året, varsler deg før trekk og viser siste dag du kan si opp.</p>
+  </div>
+
+  <p class="jump"><a href="#forskjell">Med og uten bankkobling</a> · <a href="#slik">Slik får du oversikt</a> · <a href="#lagres">Hva lagres</a> · <a href="#ulemper">Ulempen</a></p>
+
+  <section id="forskjell">
+    <h2>Med og uten bankkobling</h2>
+    <p>Apper med bankkobling henter transaksjonene dine fra banken etter at du har gitt dem tilgang, ofte med BankID. Tilgangen må som regel fornyes med jevne mellomrom. TrekkSjekk gjør det motsatt: banken og appen snakker aldri sammen, og det er du som bestemmer hva appen får se.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th></th><th>Med bankkobling</th><th>TrekkSjekk</th></tr></thead>
+        <tbody>
+          <tr><td>Innlogging i banken</td><td>Du gir appen tilgang til kontoen</td><td>Aldri</td></tr>
+          <tr><td>Slik finnes trekkene</td><td>Appen henter transaksjonene selv</td><td>Du velger en kontoutskrift (CSV eller PDF) eller legger inn selv</td></tr>
+          <tr><td>Hvor dataene ligger</td><td>Hos appen eller tjenesten den bruker</td><td>Bare på telefonen din</td></tr>
+          <tr><td>Konto hos appen</td><td>Vanligvis ja</td><td>Nei</td></tr>
+          <tr><td>Nye abonnementer</td><td>Kan dukke opp av seg selv</td><td>Legges inn, eller finnes i neste kontoutskrift</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="slik">
+    <h2>Slik får du oversikt uten bankkobling</h2>
+    <ol class="steps">
+      <li>Logg inn i nettbanken som vanlig, ikke i appen.</li>
+      <li>Last ned kontoutskriften for kontoen eller kortet du betaler abonnementene med, som <b>CSV</b> eller <b>PDF</b>. Tre måneder holder for månedlige trekk, 12 måneder finner også årlige.</li>
+      <li>Åpne TrekkSjekk, velg <b>Les inn kontoutskrift</b> og velg fila.</li>
+      <li>Huk av de faste trekkene du vil ha med. Dagligvarer, overføringer til personer og påfyll av egne kontoer hoppes over.</li>
+      <li>Vil du heller ikke bruke kontoutskrift, velg <b>Velg tjenestene selv</b> og legg dem inn.</li>
+    </ol>
+    <p>Se <a href="/banker/">hvilke banker TrekkSjekk kan lese kontoutskrift fra</a> og <a href="/finn-abonnementer/">sjekklista for å finne alle abonnementene</a>, også de som bare står som <a href="/apple-com-bill/">APPLE.COM/BILL</a> eller <a href="/google-trekk/">GOOGLE *</a> på kontoutskriften.</p>
+  </section>
+
+  <section id="lagres">
+    <h2>Hva lagres, og hva lagres ikke?</h2>
+    <p>Abonnementene du legger inn, lagres i appens eget område på telefonen. Det finnes ingen brukerkonto, og abonnementene sendes ikke til TrekkSjekk eller noen andre.</p>
+    <p>Kontoutskriften leses på telefonen, og kopien appen lager av fila slettes når lesingen er ferdig. Appen leser dato, tekst og beløp. Kontonummer, saldo og navn brukes ikke til noe. Det eneste som blir liggende igjen, er abonnementene du selv huker av.</p>
+    <p>Alt står i <a href="/personvern.html">personvernerklæringen</a>.</p>
+  </section>
+
+  <section id="ulemper" class="note">
+    <h2>Ulempen med å være uten bankkobling</h2>
+    <p>Appen ser ikke nye trekk av seg selv. Tegner du et nytt abonnement, legger du det inn, eller leser inn en ny kontoutskrift av og til, for eksempel hver tredje måned. Til gjengjeld får ingen app tilgang til kontoen din.</p>
+  </section>
+
+  <section class="faq">
+    <h2>Vanlige spørsmål</h2>
+    <h3>Finnes det en abonnementsapp uten bankkobling?</h3>
+    <p>Ja. TrekkSjekk er en norsk abonnementsapp for iPhone og Android uten bankkobling. Du logger aldri inn i banken gjennom appen og lager ingen konto. Du legger inn abonnementene selv, eller velger en kontoutskrift du har lastet ned fra nettbanken som CSV eller PDF. Fila leses på telefonen og slettes etterpå, og abonnementene lagres bare på telefonen din. Appen viser hva du betaler i måneden og i året, varsler deg før trekk og viser siste dag du kan si opp.</p>
+    <h3>Må jeg logge inn med BankID for å bruke TrekkSjekk?</h3>
+    <p>Nei. TrekkSjekk ber aldri om innlogging i banken og har ingen bankkobling. Vil du at appen skal finne trekkene for deg, laster du ned kontoutskriften fra nettbanken selv og velger fila i appen.</p>
+    <h3>Hvordan finner TrekkSjekk abonnementene uten tilgang til banken?</h3>
+    <p>Du velger en kontoutskrift (CSV eller PDF) fra nettbanken. Appen leser dato, tekst og beløp på telefonen og viser det som ser ut som faste trekk. Du huker av de du vil ha med. Du kan også legge inn abonnementene selv.</p>
+    <h3>Hva lagrer TrekkSjekk om meg?</h3>
+    <p>Abonnementene du legger inn, lagres i appens eget område på telefonen. Det finnes ingen brukerkonto, og abonnementene sendes ikke til TrekkSjekk. Innholdet i kontoutskriften lagres ikke, og kontonummer, saldo og navn i fila brukes ikke til noe.</p>
+    <h3>Hva er ulempen med en app uten bankkobling?</h3>
+    <p>Nye abonnementer dukker ikke opp av seg selv. Du legger dem inn når du tegner dem, eller leser inn en ny kontoutskrift av og til, for eksempel hver tredje måned.</p>
+    <h3>Kan TrekkSjekk si opp abonnementer for meg?</h3>
+    <p>Nei. TrekkSjekk sier aldri opp noe på egen hånd. Appen viser siste dag du kan si opp, og viser veien til siden der du sier opp hos tjenesten.</p>
+  </section>
+
+  <section class="cta">
+    <h2>Prøv uten bankkobling</h2>
+    <p>TrekkSjekk finner de faste trekkene i kontoutskriften, viser hva du betaler i måneden og i året, og siste dag du kan si opp. Ingen konto og ingen bankkobling. Gratis å laste ned for iPhone og Android.</p>
+    <p><a class="button" href="https://apps.apple.com/no/app/id6811947257?ppid=7cece6f3-3cfa-49ff-9c34-0c8acf33ae33">Last ned i App Store</a> <a class="button" href="https://play.google.com/store/apps/details?id=com.oleandrefoss.abbo&amp;referrer=utm_source%3Dnettside%26utm_medium%3Dweb">Last ned i Google Play</a></p>
+  </section>
+
+  <footer>
+    <a href="/">TrekkSjekk</a> · <a href="/si-opp/">Alle oppsigelsesguider</a> · <a href="/priser/">Priser</a> · <a href="/studentrabatt/">Studentrabatt</a> · <a href="/om.html">Om</a> · <a href="/personvern.html">Personvern</a> · Oppdatert 30. november 2026
+  </footer>
+</div>
+</body>
+</html>
