@@ -23,6 +23,7 @@ Laget av Ole André Foss (TrekkSjekk Foss, Kristiansand) fordi appene som fantes
 - [Slik sier du opp](https://trekksjekk.no/si-opp/): oppsigelsestid, siste frist og fremgangsmåte for 235 tjenester, én side per tjeneste
 - [Priser](https://trekksjekk.no/priser/): pakker og månedspriser for 170 abonnementer i Norge, med dato og kilde for hver pris
 - [Studentrabatt](https://trekksjekk.no/studentrabatt/): 21 studenttilbud på abonnementer, sortert etter hvor mye du sparer i året
+- [Hva er den billigste strømmetjenesten i Norge?](https://trekksjekk.no/billigste-strommetjeneste/): SkyShowtime Standard med reklame, 69 kr i måneden eller 549 kr i året; billigste pakke hos Netflix, HBO Max, Disney+, Prime Video, Viaplay, TV 2 Play og Apple TV, billigst uten reklame og hva årspris sparer. Ordinære priser sjekket på tjenestenes egne sider 23. november–14. desember 2026
 - [Hva er APPLE.COM/BILL?](https://trekksjekk.no/apple-com-bill/): hva trekket på kontoutskriften er, hvordan du finner ut hva det gjelder, og hvordan du sier opp
 - [Hva er GOOGLE *-trekk?](https://trekksjekk.no/google-trekk/): hva GOOGLE*-trekk fra Google Play på kontoutskriften er, hvordan du finner kjøpet i bestillingsloggen, og hvordan du sier opp
 - [Hvordan finner jeg alle abonnementene jeg betaler for?](https://trekksjekk.no/finn-abonnementer/): sjekkliste i 7 steg – kontoutskriften 12 måneder tilbake, Abonnementer på iPhone, Google Play, PayPal, AvtaleGiro/eFaktura, mobilregningen og e-posten
