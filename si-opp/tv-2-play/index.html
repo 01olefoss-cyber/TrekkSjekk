@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Slik sier du opp TV 2 Play – oppsigelsestid og frist | TrekkSjekk</title>
-<meta name="description" content="Si opp TV 2 Play på play.tv2.no/konto/abonnement – ikke i appen. Ingen oppsigelsestid, men bindingstid betales ut.">
+<meta name="description" content="Si opp TV 2 Play direkte på play.tv2.no/konto/abonnement. Ingen oppsigelsestid.">
 <link rel="canonical" href="https://trekksjekk.no/si-opp/tv-2-play/">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="nb_NO">
 <meta property="og:site_name" content="TrekkSjekk">
 <meta property="og:title" content="Slik sier du opp TV 2 Play – oppsigelsestid og frist | TrekkSjekk">
-<meta property="og:description" content="Si opp TV 2 Play på play.tv2.no/konto/abonnement – ikke i appen. Ingen oppsigelsestid, men bindingstid betales ut.">
+<meta property="og:description" content="Si opp TV 2 Play direkte på play.tv2.no/konto/abonnement. Ingen oppsigelsestid.">
 <meta property="og:url" content="https://trekksjekk.no/si-opp/tv-2-play/">
 <meta property="og:image" content="https://trekksjekk.no/bilder/ikon-512.png">
 <meta property="og:image:width" content="512">
@@ -29,19 +29,19 @@
 </style>
 <style>
 :root {
-  --ground: #FBFAFC; --surface: #FFFFFF; --ink: #1C1A22; --muted: #5E5A6B;
-  --accent: #5B3FD6; --hairline: #E4E0EC; --flag: #F4F1FB;
+  --ground: #F3F5FA; --surface: #FFFFFF; --ink: #0D1326; --muted: #566079;
+  --accent: #1E3A8A; --hairline: #E1E6F0; --flag: #EBEEF6; --green: #15803D;
   --sans: "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --ground: #15131B; --surface: #1D1A25; --ink: #EEEBF4; --muted: #A7A1B8;
-    --accent: #AC99F7; --hairline: #2E2939; --flag: #221E2E;
+    --ground: #080D1F; --surface: #111934; --ink: #EEF1F8; --muted: #A1A9BE;
+    --accent: #9DB4FF; --hairline: #212B4A; --flag: #172040; --green: #4ADE80;
   }
 }
 :root[data-theme="dark"] {
-  --ground: #15131B; --surface: #1D1A25; --ink: #EEEBF4; --muted: #A7A1B8;
-  --accent: #AC99F7; --hairline: #2E2939; --flag: #221E2E;
+  --ground: #080D1F; --surface: #111934; --ink: #EEF1F8; --muted: #A1A9BE;
+  --accent: #9DB4FF; --hairline: #212B4A; --flag: #172040; --green: #4ADE80;
 }
 * { box-sizing: border-box; }
 body {
@@ -92,7 +92,8 @@ section { margin: 0 0 40px; }
   display: inline-block; background: var(--accent); color: #fff;
   padding: 10px 18px; border-radius: 10px; font-weight: 700; text-decoration: none;
 }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .button { color: #15131B; } }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .button { color: #080D1F; } }
+:root[data-theme="dark"] .button { color: #080D1F; }
 .source { font-size: 0.85rem; color: var(--muted); }
 .table-wrap { overflow-x: auto; margin: 0 0 44px; }
 table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
@@ -134,6 +135,42 @@ tr[hidden], section[hidden] { display: none; }
 .related li a:hover { border-color: var(--accent); }
 .related .logo { width: 24px; height: 24px; border-radius: 7px; font-size: 12px; }
 
+/* Priser og studentrabatter */
+.tj-gruppe { margin: 0 0 44px; }
+.tj-gruppe h2 { font-size: 1.5rem; letter-spacing: -0.02em; margin: 0; }
+details.tj-gruppe { border-top: 1px solid var(--hairline); margin: 0; }
+details.tj-gruppe:last-of-type { border-bottom: 1px solid var(--hairline); margin-bottom: 44px; }
+details.tj-gruppe > summary { list-style: none; cursor: pointer; display: flex; align-items: baseline; gap: 12px; padding: 18px 0; scroll-margin-top: 80px; }
+details.tj-gruppe > summary::-webkit-details-marker { display: none; }
+details.tj-gruppe > summary::after { content: "+"; margin-left: auto; font-size: 1.5rem; line-height: 1; color: var(--muted); transition: transform .2s; }
+details.tj-gruppe[open] > summary::after { transform: rotate(45deg); }
+.antall { font-size: 0.85rem; color: var(--muted); }
+details[hidden] { display: none; }
+.tj { padding: 20px 0; border-bottom: 1px solid var(--hairline); }
+.tj[hidden] { display: none; }
+.tj-hode { display: flex; align-items: center; gap: 12px; }
+.tj-hode h3 { margin: 0; font-size: 1.08rem; letter-spacing: -0.01em; }
+.tj-lenke, .spar { margin-left: auto; font-size: 0.85rem; white-space: nowrap; }
+.tj-lenke { font-weight: 600; text-decoration: none; }
+.tj-lenke:hover { text-decoration: underline; }
+.spar { font-weight: 700; color: var(--green); background: var(--flag); padding: 3px 10px; border-radius: 999px; }
+.priser { margin: 10px 0 8px; font-size: 0.95rem; }
+.priser th, .priser td { border: 0; padding: 7px 0; vertical-align: top; }
+.priser tr + tr th, .priser tr + tr td { border-top: 1px dashed var(--hairline); }
+.priser th { font-size: 0.95rem; font-weight: 500; color: var(--ink); padding-right: 16px; }
+.priser th small { display: block; font-size: 0.78rem; font-weight: 400; color: var(--muted); }
+.priser td { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.priser td.tekst { white-space: normal; font-weight: 500; }
+.valuta { white-space: normal; }
+.valuta { display: block; font-size: 0.75rem; font-weight: 400; color: var(--muted); }
+.tilbud { font-weight: 700; font-size: 1.05rem; margin: 10px 0 2px; }
+.tilbud-tekst { margin: 0 0 6px; max-width: 38rem; }
+.tj .source { margin: 4px 0 0; }
+@media (max-width: 520px) {
+  .tj-hode { flex-wrap: wrap; }
+  .spar { margin-left: 48px; }
+}
+
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TrekkSjekk","item":"https://trekksjekk.no/"},{"@type":"ListItem","position":2,"name":"Oppsigelsesguider","item":"https://trekksjekk.no/si-opp/"},{"@type":"ListItem","position":3,"name":"Strømming","item":"https://trekksjekk.no/si-opp/#stromming"},{"@type":"ListItem","position":4,"name":"Slik sier du opp TV 2 Play","item":"https://trekksjekk.no/si-opp/tv-2-play/"}]}</script>
 </head>
@@ -143,65 +180,74 @@ tr[hidden], section[hidden] { display: none; }
 
   <p class="eyebrow">Oppsigelsesguide</p>
   <div class="tittel"><img class="logo" src="/bilder/logoer/tv2.no.webp" alt="" width="52" height="52" loading="lazy"><h1>Slik sier du opp TV 2 Play</h1></div>
-  <p class="meta">Steg-for-steg-guide · Hentet fra leverandørens egne sider</p>
+  <p class="meta">Steg-for-steg-guide · Sist kontrollert 26. oktober 2026</p>
 
   <section class="short">
     <h2>Kort svar</h2>
-    <p>Du sier opp TV 2 Play på nettsiden <a href="https://play.tv2.no/konto/abonnement" rel="nofollow">play.tv2.no/konto/abonnement</a>, ikke i appen. Velg Stopp. Det er ingen oppsigelsestid: du beholder tilgangen ut perioden du har betalt for. Har du bindingstid, betaler du resten av den.</p>
+    <p>Du sier opp TV 2 Play direkte på play.tv2.no/konto/abonnement. Ingen oppsigelsestid: vil du slippe trekket 1. april 2027, må du si opp senest 31. mars 2027. Betaler du gjennom iPhone, sier du opp i App Store i stedet.</p>
   </section>
 
   <dl class="facts">
-    <div><dt>Oppsigelsestid</dt><dd>Ingen. Du beholder tilgangen ut perioden du har betalt for.</dd></div>
-    <div><dt>Frist</dt><dd>Før neste trekkdato.</dd></div>
-    <div><dt>Bindingstid</dt><dd>Stopper du før bindingen er over, betaler du de gjenstående bindingsmånedene.</dd></div>
-    <div><dt>Korteste tid</dt><dd>1 måned (unntak ved kampanjer).</dd></div>
-    <div><dt>Angrerett</dt><dd>Gjelder ikke etter at du har fått tilgang.</dd></div>
-    <div><dt>Si opp her</dt><dd><a href="https://play.tv2.no/konto/abonnement" rel="nofollow">play.tv2.no/konto/abonnement</a> (bare på nettsiden)</dd></div>
+    <div><dt>Oppsigelsestid</dt><dd>Ingen oppsigelsestid</dd></div>
+    <div><dt>Eksempel</dt><dd>Vil du slippe trekket 1. april 2027, må oppsigelsen være inne senest <strong>31. mars 2027</strong>.</dd></div>
+    <div><dt>Bindingstid</dt><dd>Stopper du før bindingen er over, beholder du tilgangen, men betaler de gjenstående bindingsmånedene. Bindingen står i kjøpsbekreftelsen og på kontosiden.</dd></div>
+    <div><dt>Si opp her</dt><dd><a href="https://play.tv2.no/konto/abonnement" rel="nofollow">play.tv2.no/konto/abonnement</a></dd></div>
   </dl>
 
   <section>
     <h2>Slik gjør du det</h2>
-    <ol class="steps"><li>Logg inn på <a href="https://play.tv2.no/konto/abonnement" rel="nofollow">play.tv2.no/konto/abonnement</a> og gå til «Abonnement og kjøp». Det går bare på nettsiden, ikke i appen.</li><li>Velg Stopp. Abonnementet fornyes ikke, og du har tilgang ut perioden du har betalt for.</li><li>Du får kvittering på e-post. Siste dag med tilgang står i e-posten og på kontosiden.</li><li>Angret? Har du fortsatt tilgang, logger du inn og stopper oppsigelsen.</li></ol>
+    <ol class="steps"><li>Gå til <a href="https://play.tv2.no/konto/abonnement" rel="nofollow">play.tv2.no/konto/abonnement</a>.</li><li>Logg inn på play.tv2.no/konto/abonnement og gå til «Abonnement og kjøp». Det går bare på nettsiden, ikke i appen.</li><li>Velg Stopp. Abonnementet fornyes ikke, og du har tilgang ut perioden du har betalt for.</li><li>Du får kvittering på e-post. Siste dag med tilgang står i e-posten og på kontosiden.</li><li>Vil du heller ta pause: pausen starter når betalt periode (eller avtaletiden) er over. Du betaler ikke og har ikke tilgang, og abonnementet starter igjen av seg selv – TV 2 sender ingen påminnelse.</li><li>Har du TV 2 Play gjennom TV-leverandøren (Allente, Altibox, RiksTV, Strim, Telenor, Telia)? Sjekk hos leverandøren eller på kontosiden.</li><li>Angret? Har du fortsatt tilgang, logger du inn og stopper oppsigelsen.</li></ol>
   </section>
 
+
+  <section class="pris">
+    <h2>Hva koster TV 2 Play?</h2>
+    <table class="priser"><tbody>
+        <tr><th scope="row">Nyheter</th><td><span class="belop">fra 69 kr</span> i måneden</td></tr>
+        <tr><th scope="row">Start</th><td><span class="belop">fra 109 kr</span> i måneden</td></tr>
+        <tr><th scope="row">Standard med reklame</th><td><span class="belop">199 kr</span> i måneden</td></tr>
+        <tr><th scope="row">Standard</th><td><span class="belop">279 kr</span> i måneden</td></tr>
+        <tr><th scope="row">Standard – år</th><td><span class="belop">2 799 kr</span> i året</td></tr>
+        <tr><th scope="row">Standard med reklame – år</th><td><span class="belop">1 999 kr</span> i året</td></tr>
+        <tr><th scope="row">Premium med reklame</th><td><span class="belop">409 kr</span> i måneden</td></tr>
+        <tr><th scope="row">Premium</th><td><span class="belop">489 kr</span> i måneden</td></tr>
+    </tbody></table>
+    <p class="source">Kontrollert 25. oktober 2026 hos <a href="https://hjelp.tv2.no/hovedkategori/konto-og-abonnement/tv-2-play-endrer-pris-pa-pakkene-premium-og-standard" rel="nofollow noopener">hjelp.tv2.no/hovedkategori/konto-og-abonnement/tv-2-play-endrer-pris-pa-pakkene-premium-og-standard</a> og play.tv2.no/pakker. <a href="/priser/#tv-2-play">Alle 12 pakkene på prissiden</a>.</p>
+  </section>
 
   <section class="faq">
     <h2>Vanlige spørsmål</h2>
     <h3>Hvor lang oppsigelsestid har TV 2 Play?</h3>
-    <p>Ingen. Når du velger Stopp, fornyes ikke abonnementet, og du beholder tilgangen ut perioden du har betalt for.</p>
-    <h3>Kan jeg si opp TV 2 Play i appen?</h3>
-    <p>Nei. Det går bare på nettsiden: logg inn på play.tv2.no/konto/abonnement og gå til «Abonnement og kjøp».</p>
+    <p>Ingen oppsigelsestid. Du beholder tilgangen ut perioden du har betalt for.</p>
+    <h3>Kan jeg si opp TV 2 Play når som helst?</h3>
+    <p>Ja. Du kan si opp når som helst, senest dagen før neste trekk, og beholder tilgangen ut perioden du har betalt for. Har du bindingstid, gjelder dette: Stopper du før bindingen er over, beholder du tilgangen, men betaler de gjenstående bindingsmånedene. Bindingen står i kjøpsbekreftelsen og på kontosiden.</p>
     <h3>Når må jeg si opp TV 2 Play for å slippe neste trekk?</h3>
-    <p>Før neste trekkdato. Siste dag med tilgang står i kvitteringen på e-post og på kontosiden.</p>
-    <h3>Hva om jeg har bindingstid?</h3>
-    <p>Da betaler du resten av bindingen uansett. TV 2 skriver: «Dersom du klikker på stopp-knappen … før datoen, vil du likevel ha tilgang og blir trukket for resterende måneder ut bindingstiden.» Bindingen står i kjøpsbekreftelsen og på kontosiden.</p>
-    <h3>Hvor kort kan jeg ha TV 2 Play?</h3>
-    <p>TV 2 skriver: «Den korteste tiden du kan ha et abonnement er 1 måned. Det finnes unntak ved kampanjer.»</p>
-    <h3>Har jeg angrerett på TV 2 Play?</h3>
-    <p>Som regel ikke. TV 2 skriver at «angreretten ikke gjelder etter at du har fått tilgang til tjenesten.»</p>
-    <h3>Hva er forskjellen på Stopp og Pause?</h3>
-    <p>Stopp avslutter abonnementet når betalt periode er over. Pause starter også når betalt periode (eller avtaletiden) er over: du betaler ikke og har ikke tilgang, men abonnementet starter igjen av seg selv, og TV 2 sender ingen påminnelse.</p>
-    <h3>Jeg har TV 2 Play gjennom TV-leverandøren. Hvordan sier jeg opp?</h3>
-    <p>Har du TV 2 Play gjennom Allente, Altibox, RiksTV, Strim, Telenor eller Telia, sjekk hos leverandøren eller på kontosiden hos TV 2 Play.</p>
+    <p>Vil du slippe trekket 1. april 2027, må oppsigelsen være inne senest 31. mars 2027.</p>
+    <h3>Hva skjer med TV 2 Play etter at jeg har sagt opp?</h3>
+    <p>Du beholder tilgangen ut perioden du allerede har betalt for. Deretter stopper trekkene.</p>
+    <h3>Hvordan sier jeg opp TV 2 Play gjennom Apple?</h3>
+    <p>Kjøpte du TV 2 Play inne i appen på iPhone, er det Apple som tar betalt. Gå til Innstillinger → navnet ditt øverst → Abonnementer → TV 2 Play → Avslutt abonnement, senest dagen før fornyelsen. Står TV 2 Play ikke der, betaler du direkte og må si opp hos TV 2 Play.</p>
     <h3>Hvordan vet jeg at TV 2 Play faktisk er avsluttet?</h3>
-    <p>Du får kvittering på e-post. Ta vare på den, og sjekk at det ikke kommer et nytt trekk fra TV 2 Play på kontoutskriften etter siste dag med tilgang.</p>
+    <p>Ta vare på bekreftelsen du får på e-post, eller ta et skjermbilde av at abonnementet står som avsluttet. Sjekk deretter at det ikke kommer et nytt trekk fra TV 2 Play på kontoutskriften etter at oppsigelsen skal ha fått virkning.</p>
+    <h3>Hva koster TV 2 Play?</h3>
+    <p>TV 2 Play koster fra 69 kr i måneden for Nyheter, fra 109 kr for Start, 199 kr for Standard med reklame og 279 kr for Standard. Prisene er kontrollert 25. oktober 2026 hos TV 2 Play.</p>
   </section>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hvor lang oppsigelsestid har TV 2 Play?","acceptedAnswer":{"@type":"Answer","text":"Ingen. Når du velger Stopp, fornyes ikke abonnementet, og du beholder tilgangen ut perioden du har betalt for."}},{"@type":"Question","name":"Kan jeg si opp TV 2 Play i appen?","acceptedAnswer":{"@type":"Answer","text":"Nei. Det går bare på nettsiden: logg inn på play.tv2.no/konto/abonnement og gå til «Abonnement og kjøp»."}},{"@type":"Question","name":"Når må jeg si opp TV 2 Play for å slippe neste trekk?","acceptedAnswer":{"@type":"Answer","text":"Før neste trekkdato. Siste dag med tilgang står i kvitteringen på e-post og på kontosiden."}},{"@type":"Question","name":"Hva om jeg har bindingstid?","acceptedAnswer":{"@type":"Answer","text":"Da betaler du resten av bindingen uansett. TV 2 skriver: «Dersom du klikker på stopp-knappen … før datoen, vil du likevel ha tilgang og blir trukket for resterende måneder ut bindingstiden.» Bindingen står i kjøpsbekreftelsen og på kontosiden."}},{"@type":"Question","name":"Hvor kort kan jeg ha TV 2 Play?","acceptedAnswer":{"@type":"Answer","text":"TV 2 skriver: «Den korteste tiden du kan ha et abonnement er 1 måned. Det finnes unntak ved kampanjer.»"}},{"@type":"Question","name":"Har jeg angrerett på TV 2 Play?","acceptedAnswer":{"@type":"Answer","text":"Som regel ikke. TV 2 skriver at «angreretten ikke gjelder etter at du har fått tilgang til tjenesten.»"}},{"@type":"Question","name":"Hva er forskjellen på Stopp og Pause?","acceptedAnswer":{"@type":"Answer","text":"Stopp avslutter abonnementet når betalt periode er over. Pause starter også når betalt periode (eller avtaletiden) er over: du betaler ikke og har ikke tilgang, men abonnementet starter igjen av seg selv, og TV 2 sender ingen påminnelse."}},{"@type":"Question","name":"Jeg har TV 2 Play gjennom TV-leverandøren. Hvordan sier jeg opp?","acceptedAnswer":{"@type":"Answer","text":"Har du TV 2 Play gjennom Allente, Altibox, RiksTV, Strim, Telenor eller Telia, sjekk hos leverandøren eller på kontosiden hos TV 2 Play."}},{"@type":"Question","name":"Hvordan vet jeg at TV 2 Play faktisk er avsluttet?","acceptedAnswer":{"@type":"Answer","text":"Du får kvittering på e-post. Ta vare på den, og sjekk at det ikke kommer et nytt trekk fra TV 2 Play på kontoutskriften etter siste dag med tilgang."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hvor lang oppsigelsestid har TV 2 Play?","acceptedAnswer":{"@type":"Answer","text":"Ingen oppsigelsestid. Du beholder tilgangen ut perioden du har betalt for."}},{"@type":"Question","name":"Kan jeg si opp TV 2 Play når som helst?","acceptedAnswer":{"@type":"Answer","text":"Ja. Du kan si opp når som helst, senest dagen før neste trekk, og beholder tilgangen ut perioden du har betalt for. Har du bindingstid, gjelder dette: Stopper du før bindingen er over, beholder du tilgangen, men betaler de gjenstående bindingsmånedene. Bindingen står i kjøpsbekreftelsen og på kontosiden."}},{"@type":"Question","name":"Når må jeg si opp TV 2 Play for å slippe neste trekk?","acceptedAnswer":{"@type":"Answer","text":"Vil du slippe trekket 1. april 2027, må oppsigelsen være inne senest 31. mars 2027."}},{"@type":"Question","name":"Hva skjer med TV 2 Play etter at jeg har sagt opp?","acceptedAnswer":{"@type":"Answer","text":"Du beholder tilgangen ut perioden du allerede har betalt for. Deretter stopper trekkene."}},{"@type":"Question","name":"Hvordan sier jeg opp TV 2 Play gjennom Apple?","acceptedAnswer":{"@type":"Answer","text":"Kjøpte du TV 2 Play inne i appen på iPhone, er det Apple som tar betalt. Gå til Innstillinger → navnet ditt øverst → Abonnementer → TV 2 Play → Avslutt abonnement, senest dagen før fornyelsen. Står TV 2 Play ikke der, betaler du direkte og må si opp hos TV 2 Play."}},{"@type":"Question","name":"Hvordan vet jeg at TV 2 Play faktisk er avsluttet?","acceptedAnswer":{"@type":"Answer","text":"Ta vare på bekreftelsen du får på e-post, eller ta et skjermbilde av at abonnementet står som avsluttet. Sjekk deretter at det ikke kommer et nytt trekk fra TV 2 Play på kontoutskriften etter at oppsigelsen skal ha fått virkning."}},{"@type":"Question","name":"Hva koster TV 2 Play?","acceptedAnswer":{"@type":"Answer","text":"TV 2 Play koster fra 69 kr i måneden for Nyheter, fra 109 kr for Start, 199 kr for Standard med reklame og 279 kr for Standard. Prisene er kontrollert 25. oktober 2026 hos TV 2 Play."}}]}</script>
   <section class="cta">
     <h2>Hold oversikt med TrekkSjekk</h2>
     <p>Samle abonnementene dine og få varsel før fristen går ut – ikke bare før trekket. Ingen bankinnlogging.</p>
     <p><a class="button" href="https://apps.apple.com/no/app/id6811947257?ppid=7cece6f3-3cfa-49ff-9c34-0c8acf33ae33">Last ned i App Store</a> <a class="button" href="https://play.google.com/store/apps/details?id=com.oleandrefoss.abbo&amp;referrer=utm_source%3Dnettside%26utm_medium%3Dweb">Last ned i Google Play</a></p>
   </section>
 
-  <p class="source">Kilde: TV 2s hjelpesider om <a href="https://hjelp.tv2.no/hovedkategori/konto-og-abonnement/oppsigelse" rel="nofollow noopener">oppsigelse</a>, <a href="https://hjelp.tv2.no/hovedkategori/konto-og-abonnement/abonnement" rel="nofollow noopener">abonnement</a> og <a href="https://hjelp.tv2.no/hovedkategori/konto-og-abonnement/angrerett-hos-tv-2-play" rel="nofollow noopener">angrerett</a>, lest 26. og 31. oktober 2026. Vilkår kan endres – sjekk alltid hos TV 2 Play før du sier opp.</p>
+  <p class="source">Kilde: <a href="https://hjelp.tv2.no/hovedkategori/konto-og-abonnement/oppsigelse" rel="nofollow noopener">hjelp.tv2.no/hovedkategori/konto-og-abonnement/oppsigelse</a> og …/pause-abo (26.10.2026). Vilkår kan endres – sjekk alltid hos TV 2 Play før du sier opp.</p>
 
   <section class="related">
     <h2>Andre guider i strømming</h2>
-    <ul><li><a href="/si-opp/skyshowtime/"><img class="logo" src="/bilder/logoer/skyshowtime.com.webp" alt="" width="24" height="24" loading="lazy">Slik sier du opp SkyShowtime</a></li><li><a href="/si-opp/strim/"><img class="logo" src="/bilder/logoer/strim.no.webp" alt="" width="24" height="24" loading="lazy">Slik sier du opp Strim</a></li><li><a href="/si-opp/tennis-tv/"><img class="logo" src="/bilder/logoer/tennistv.com.png" alt="" width="24" height="24" loading="lazy">Slik sier du opp Tennis TV</a></li><li><a href="/si-opp/ufc-fight-pass/"><img class="logo" src="/bilder/logoer/ufcfightpass.com.png" alt="" width="24" height="24" loading="lazy">Slik sier du opp UFC Fight Pass</a></li><li><a href="/si-opp/viaplay/"><img class="logo" src="/bilder/logoer/viaplay.no.webp" alt="" width="24" height="24" loading="lazy">Slik sier du opp Viaplay</a></li></ul>
+    <ul><li><a href="/si-opp/storyreel/"><span class="logo bokstav" style="background:#6C63FF;width:24px;height:24px" aria-hidden="true">S</span>Slik sier du opp StoryReel</a></li><li><a href="/si-opp/strim/"><img class="logo" src="/bilder/logoer/strim.no.webp" alt="" width="24" height="24" loading="lazy">Slik sier du opp Strim</a></li><li><a href="/si-opp/tennis-tv/"><img class="logo" src="/bilder/logoer/tennistv.com.png" alt="" width="24" height="24" loading="lazy">Slik sier du opp Tennis TV</a></li><li><a href="/si-opp/ufc-fight-pass/"><img class="logo" src="/bilder/logoer/ufcfightpass.com.png" alt="" width="24" height="24" loading="lazy">Slik sier du opp UFC Fight Pass</a></li><li><a href="/si-opp/viaplay/"><img class="logo" src="/bilder/logoer/viaplay.no.webp" alt="" width="24" height="24" loading="lazy">Slik sier du opp Viaplay</a></li></ul>
   </section>
 
   <footer>
-    <a href="/">TrekkSjekk</a> · <a href="/si-opp/">Alle oppsigelsesguider</a> · <a href="/om.html">Om</a> · <a href="/personvern.html">Personvern</a> · Oppdatert 31. oktober 2026
+    <a href="/">TrekkSjekk</a> · <a href="/si-opp/">Alle oppsigelsesguider</a> · <a href="/priser/">Priser</a> · <a href="/studentrabatt/">Studentrabatt</a> · <a href="/om.html">Om</a> · <a href="/personvern.html">Personvern</a> · Oppdatert 30. desember 2026
   </footer>
 </div>
 </body>

@@ -20,8 +20,8 @@ Laget av Ole André Foss (TrekkSjekk Foss, Kristiansand) fordi appene som fantes
 - [Forsiden](https://trekksjekk.no/): funksjoner, kalkulator, priser, spørsmål og svar
 - [Om TrekkSjekk](https://trekksjekk.no/om.html): hvorfor appen finnes, hva den gjør og ikke gjør, hvem som står bak
 - [Sammenlign](https://trekksjekk.no/sammenlign.html): ærlig sammenligning av TrekkSjekk, nettbanken, apper med bankkobling og regneark – hvem hver passer for
-- [Slik sier du opp](https://trekksjekk.no/si-opp/): oppsigelsestid, siste frist og fremgangsmåte for 235 tjenester, én side per tjeneste
-- [Priser](https://trekksjekk.no/priser/): pakker og månedspriser for 170 abonnementer i Norge, med dato og kilde for hver pris
+- [Slik sier du opp](https://trekksjekk.no/si-opp/): oppsigelsestid, siste frist og fremgangsmåte for 309 tjenester, én side per tjeneste
+- [Priser](https://trekksjekk.no/priser/): pakker og månedspriser for 247 abonnementer i Norge, med dato og kilde for hver pris
 - [Studentrabatt](https://trekksjekk.no/studentrabatt/): 21 studenttilbud på abonnementer, sortert etter hvor mye du sparer i året
 - [Hva er den billigste strømmetjenesten i Norge?](https://trekksjekk.no/billigste-strommetjeneste/): SkyShowtime Standard med reklame, 69 kr i måneden eller 549 kr i året; billigste pakke hos Netflix, HBO Max, Disney+, Prime Video, Viaplay, TV 2 Play og Apple TV, billigst uten reklame og hva årspris sparer. Ordinære priser sjekket på tjenestenes egne sider 23. november–14. desember 2026
 - [Hva er APPLE.COM/BILL?](https://trekksjekk.no/apple-com-bill/): hva trekket på kontoutskriften er, hvordan du finner ut hva det gjelder, og hvordan du sier opp
@@ -41,4 +41,4 @@ Laget av Ole André Foss (TrekkSjekk Foss, Kristiansand) fordi appene som fantes
 - [Google Play](https://play.google.com/store/apps/details?id=com.oleandrefoss.abbo&referrer=utm_source%3Dnettside%26utm_medium%3Dweb)
 
 ## Alt i ren tekst
-- [llms-full.txt](https://trekksjekk.no/llms-full.txt): oppsigelsestid for 235 tjenester, priser for 170 og alle studentrabattene, én linje per tjeneste
+- [llms-full.txt](https://trekksjekk.no/llms-full.txt): oppsigelsestid for 309 tjenester, priser for 247 og alle studentrabattene, én linje per tjeneste
