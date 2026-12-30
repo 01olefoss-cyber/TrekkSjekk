@@ -133,6 +133,8 @@ tr[hidden], section[hidden] { display: none; }
 .related ul { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 6px; }
 .related li a { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 1px solid var(--hairline); border-radius: 12px; color: var(--ink); text-decoration: none; background: var(--surface); }
 .related li a:hover { border-color: var(--accent); }
+.related li a span { flex: 1; min-width: 0; }
+.related li a small { color: var(--muted); font-size: 0.8rem; white-space: nowrap; }
 .related .logo { width: 24px; height: 24px; border-radius: 7px; font-size: 12px; }
 
 /* Priser og studentrabatter */
@@ -209,6 +211,7 @@ details[hidden] { display: none; }
     <p>Ta vare på bekreftelsen du får på e-post, eller ta et skjermbilde av at abonnementet står som avsluttet. Sjekk deretter at det ikke kommer et nytt trekk fra Godtlevert på kontoutskriften etter at oppsigelsen skal ha fått virkning.</p>
   </section>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hvor lang oppsigelsestid har Godtlevert?","acceptedAnswer":{"@type":"Answer","text":"Ingen bindingstid. Men endring eller avbestilling av en kommende levering må gjøres innen tirsdag klokka 23.59."}},{"@type":"Question","name":"Kan jeg si opp Godtlevert når som helst?","acceptedAnswer":{"@type":"Answer","text":"Ingen bindingstid."}},{"@type":"Question","name":"Hvordan vet jeg at Godtlevert faktisk er avsluttet?","acceptedAnswer":{"@type":"Answer","text":"Ta vare på bekreftelsen du får på e-post, eller ta et skjermbilde av at abonnementet står som avsluttet. Sjekk deretter at det ikke kommer et nytt trekk fra Godtlevert på kontoutskriften etter at oppsigelsen skal ha fått virkning."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Slik sier du opp Godtlevert","description":"Slik sier du opp Godtlevert: Logg inn og pause eller avslutt leveransene under kontoen din.","inLanguage":"nb","mainEntityOfPage":"https://trekksjekk.no/si-opp/godtlevert/","about":{"@type":"Thing","name":"Godtlevert"},"author":{"@type":"Organization","name":"TrekkSjekk","url":"https://trekksjekk.no/"},"publisher":{"@type":"Organization","name":"TrekkSjekk","url":"https://trekksjekk.no/"}}</script>
   <section class="cta">
     <h2>Hold oversikt med TrekkSjekk</h2>
     <p>Samle abonnementene dine og få varsel før fristen går ut – ikke bare før trekket. Ingen bankinnlogging.</p>
@@ -219,7 +222,7 @@ details[hidden] { display: none; }
 
   <section class="related">
     <h2>Andre guider i mat og levering</h2>
-    <ul><li><a href="/si-opp/adams-matkasse/"><img class="logo" src="/bilder/logoer/adamsmatkasse.no.webp" alt="" width="24" height="24" loading="lazy">Slik sier du opp Adams Matkasse</a></li><li><a href="/si-opp/foodora/"><img class="logo" src="/bilder/logoer/foodora.no.webp" alt="" width="24" height="24" loading="lazy">Slik sier du opp Foodora</a></li><li><a href="/si-opp/wolt/"><img class="logo" src="/bilder/logoer/wolt.com.webp" alt="" width="24" height="24" loading="lazy">Slik sier du opp Wolt</a></li></ul>
+    <ul><li><a href="/si-opp/adams-matkasse/"><img class="logo" src="/bilder/logoer/adamsmatkasse.no.webp" alt="" width="24" height="24" loading="lazy"><span>Slik sier du opp Adams Matkasse</span></a></li><li><a href="/si-opp/foodora/"><img class="logo" src="/bilder/logoer/foodora.no.webp" alt="" width="24" height="24" loading="lazy"><span>Slik sier du opp Foodora</span></a></li><li><a href="/si-opp/wolt/"><img class="logo" src="/bilder/logoer/wolt.com.webp" alt="" width="24" height="24" loading="lazy"><span>Slik sier du opp Wolt</span><small>99 kr/mnd</small></a></li></ul>
   </section>
 
   <footer>
