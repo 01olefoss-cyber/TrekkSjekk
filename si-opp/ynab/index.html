@@ -29,19 +29,19 @@
 </style>
 <style>
 :root {
-  --ground: #FBFAFC; --surface: #FFFFFF; --ink: #1C1A22; --muted: #5E5A6B;
-  --accent: #5B3FD6; --hairline: #E4E0EC; --flag: #F4F1FB;
+  --ground: #F3F5FA; --surface: #FFFFFF; --ink: #0D1326; --muted: #566079;
+  --accent: #1E3A8A; --hairline: #E1E6F0; --flag: #EBEEF6; --green: #15803D;
   --sans: "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --ground: #15131B; --surface: #1D1A25; --ink: #EEEBF4; --muted: #A7A1B8;
-    --accent: #AC99F7; --hairline: #2E2939; --flag: #221E2E;
+    --ground: #080D1F; --surface: #111934; --ink: #EEF1F8; --muted: #A1A9BE;
+    --accent: #9DB4FF; --hairline: #212B4A; --flag: #172040; --green: #4ADE80;
   }
 }
 :root[data-theme="dark"] {
-  --ground: #15131B; --surface: #1D1A25; --ink: #EEEBF4; --muted: #A7A1B8;
-  --accent: #AC99F7; --hairline: #2E2939; --flag: #221E2E;
+  --ground: #080D1F; --surface: #111934; --ink: #EEF1F8; --muted: #A1A9BE;
+  --accent: #9DB4FF; --hairline: #212B4A; --flag: #172040; --green: #4ADE80;
 }
 * { box-sizing: border-box; }
 body {
@@ -92,7 +92,8 @@ section { margin: 0 0 40px; }
   display: inline-block; background: var(--accent); color: #fff;
   padding: 10px 18px; border-radius: 10px; font-weight: 700; text-decoration: none;
 }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .button { color: #15131B; } }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .button { color: #080D1F; } }
+:root[data-theme="dark"] .button { color: #080D1F; }
 .source { font-size: 0.85rem; color: var(--muted); }
 .table-wrap { overflow-x: auto; margin: 0 0 44px; }
 table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
@@ -134,6 +135,42 @@ tr[hidden], section[hidden] { display: none; }
 .related li a:hover { border-color: var(--accent); }
 .related .logo { width: 24px; height: 24px; border-radius: 7px; font-size: 12px; }
 
+/* Priser og studentrabatter */
+.tj-gruppe { margin: 0 0 44px; }
+.tj-gruppe h2 { font-size: 1.5rem; letter-spacing: -0.02em; margin: 0; }
+details.tj-gruppe { border-top: 1px solid var(--hairline); margin: 0; }
+details.tj-gruppe:last-of-type { border-bottom: 1px solid var(--hairline); margin-bottom: 44px; }
+details.tj-gruppe > summary { list-style: none; cursor: pointer; display: flex; align-items: baseline; gap: 12px; padding: 18px 0; scroll-margin-top: 80px; }
+details.tj-gruppe > summary::-webkit-details-marker { display: none; }
+details.tj-gruppe > summary::after { content: "+"; margin-left: auto; font-size: 1.5rem; line-height: 1; color: var(--muted); transition: transform .2s; }
+details.tj-gruppe[open] > summary::after { transform: rotate(45deg); }
+.antall { font-size: 0.85rem; color: var(--muted); }
+details[hidden] { display: none; }
+.tj { padding: 20px 0; border-bottom: 1px solid var(--hairline); }
+.tj[hidden] { display: none; }
+.tj-hode { display: flex; align-items: center; gap: 12px; }
+.tj-hode h3 { margin: 0; font-size: 1.08rem; letter-spacing: -0.01em; }
+.tj-lenke, .spar { margin-left: auto; font-size: 0.85rem; white-space: nowrap; }
+.tj-lenke { font-weight: 600; text-decoration: none; }
+.tj-lenke:hover { text-decoration: underline; }
+.spar { font-weight: 700; color: var(--green); background: var(--flag); padding: 3px 10px; border-radius: 999px; }
+.priser { margin: 10px 0 8px; font-size: 0.95rem; }
+.priser th, .priser td { border: 0; padding: 7px 0; vertical-align: top; }
+.priser tr + tr th, .priser tr + tr td { border-top: 1px dashed var(--hairline); }
+.priser th { font-size: 0.95rem; font-weight: 500; color: var(--ink); padding-right: 16px; }
+.priser th small { display: block; font-size: 0.78rem; font-weight: 400; color: var(--muted); }
+.priser td { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.priser td.tekst { white-space: normal; font-weight: 500; }
+.valuta { white-space: normal; }
+.valuta { display: block; font-size: 0.75rem; font-weight: 400; color: var(--muted); }
+.tilbud { font-weight: 700; font-size: 1.05rem; margin: 10px 0 2px; }
+.tilbud-tekst { margin: 0 0 6px; max-width: 38rem; }
+.tj .source { margin: 4px 0 0; }
+@media (max-width: 520px) {
+  .tj-hode { flex-wrap: wrap; }
+  .spar { margin-left: 48px; }
+}
+
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TrekkSjekk","item":"https://trekksjekk.no/"},{"@type":"ListItem","position":2,"name":"Oppsigelsesguider","item":"https://trekksjekk.no/si-opp/"},{"@type":"ListItem","position":3,"name":"Annet","item":"https://trekksjekk.no/si-opp/#annet"},{"@type":"ListItem","position":4,"name":"Slik sier du opp YNAB","item":"https://trekksjekk.no/si-opp/ynab/"}]}</script>
 </head>
@@ -147,12 +184,12 @@ tr[hidden], section[hidden] { display: none; }
 
   <section class="short">
     <h2>Kort svar</h2>
-    <p>Gå til app.ynab.com/settings. Sjekk App Store først. Ingen oppsigelsestid: vil du slippe trekket 1. februar 2027, må du si opp senest 31. januar 2027. Betaler du gjennom iPhone, sier du opp i App Store i stedet.</p>
+    <p>Gå til app.ynab.com/settings. Sjekk App Store først. Ingen oppsigelsestid: vil du slippe trekket 1. april 2027, må du si opp senest 31. mars 2027. Betaler du gjennom iPhone, sier du opp i App Store i stedet.</p>
   </section>
 
   <dl class="facts">
     <div><dt>Oppsigelsestid</dt><dd>Ingen oppsigelsestid</dd></div>
-    <div><dt>Eksempel</dt><dd>Vil du slippe trekket 1. februar 2027, må oppsigelsen være inne senest <strong>31. januar 2027</strong>.</dd></div>
+    <div><dt>Eksempel</dt><dd>Vil du slippe trekket 1. april 2027, må oppsigelsen være inne senest <strong>31. mars 2027</strong>.</dd></div>
     <div><dt>Bindingstid</dt><dd>Månedsplanen refunderes ikke. Årsplanen kan gi «a prorated refund for the remaining time» hvis du sletter kontoen etter den 34 dager lange gratisperioden – men bare ved kjøp direkte fra YNAB, ikke via App Store.</dd></div>
     <div><dt>Lenke</dt><dd><a href="https://app.ynab.com/settings" rel="nofollow">app.ynab.com/settings</a></dd></div>
     <div><dt>Kontakt</dt><dd>e-post <a href="mailto:support@ynab.com">support@ynab.com</a></dd></div>
@@ -164,6 +201,15 @@ tr[hidden], section[hidden] { display: none; }
   </section>
 
 
+  <section class="pris">
+    <h2>Hva koster YNAB?</h2>
+    <table class="priser"><tbody>
+        <tr><th scope="row">YNAB</th><td><span class="belop">ca. 176 kr</span> i måneden<span class="valuta">14,99 USD + 25 % mva., omregnet</span></td></tr>
+        <tr><th scope="row">Årlig<small>Binding: 12 måneders bindingstid</small></th><td><span class="belop">ca. 1 281 kr</span> i året<span class="valuta">109 USD + 25 % mva., omregnet</span></td></tr>
+    </tbody></table>
+    <p class="source">Kontrollert 8. oktober 2026 hos <a href="https://www.ynab.com/pricing" rel="nofollow noopener">www.ynab.com/pricing</a>. <a href="/priser/#ynab">Se prisene på prissiden</a>.</p>
+  </section>
+
   <section class="faq">
     <h2>Vanlige spørsmål</h2>
     <h3>Hvor lang oppsigelsestid har YNAB?</h3>
@@ -171,7 +217,7 @@ tr[hidden], section[hidden] { display: none; }
     <h3>Kan jeg si opp YNAB når som helst?</h3>
     <p>Ja. Du kan si opp når som helst, senest dagen før neste trekk, og beholder tilgangen ut perioden du har betalt for. Har du bindingstid, gjelder dette: Månedsplanen refunderes ikke. Årsplanen kan gi «a prorated refund for the remaining time» hvis du sletter kontoen etter den 34 dager lange gratisperioden – men bare ved kjøp direkte fra YNAB, ikke via App Store.</p>
     <h3>Når må jeg si opp YNAB for å slippe neste trekk?</h3>
-    <p>Vil du slippe trekket 1. februar 2027, må oppsigelsen være inne senest 31. januar 2027.</p>
+    <p>Vil du slippe trekket 1. april 2027, må oppsigelsen være inne senest 31. mars 2027.</p>
     <h3>Hva skjer med YNAB etter at jeg har sagt opp?</h3>
     <p>Du beholder tilgangen ut perioden du allerede har betalt for. Deretter stopper trekkene.</p>
     <h3>Hvordan sier jeg opp YNAB gjennom Apple?</h3>
@@ -180,8 +226,10 @@ tr[hidden], section[hidden] { display: none; }
     <p>Du kan nå YNAB på e-post support@ynab.com. Be om skriftlig bekreftelse på oppsigelsen.</p>
     <h3>Hvordan vet jeg at YNAB faktisk er avsluttet?</h3>
     <p>Ta vare på bekreftelsen du får på e-post, eller ta et skjermbilde av at abonnementet står som avsluttet. Sjekk deretter at det ikke kommer et nytt trekk fra YNAB på kontoutskriften etter at oppsigelsen skal ha fått virkning.</p>
+    <h3>Hva koster YNAB?</h3>
+    <p>YNAB koster ca. 176 kr i måneden. Prisene er kontrollert 8. oktober 2026 hos YNAB.</p>
   </section>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hvor lang oppsigelsestid har YNAB?","acceptedAnswer":{"@type":"Answer","text":"Ingen oppsigelsestid. Du beholder tilgangen ut fakturasyklusen."}},{"@type":"Question","name":"Kan jeg si opp YNAB når som helst?","acceptedAnswer":{"@type":"Answer","text":"Ja. Du kan si opp når som helst, senest dagen før neste trekk, og beholder tilgangen ut perioden du har betalt for. Har du bindingstid, gjelder dette: Månedsplanen refunderes ikke. Årsplanen kan gi «a prorated refund for the remaining time» hvis du sletter kontoen etter den 34 dager lange gratisperioden – men bare ved kjøp direkte fra YNAB, ikke via App Store."}},{"@type":"Question","name":"Når må jeg si opp YNAB for å slippe neste trekk?","acceptedAnswer":{"@type":"Answer","text":"Vil du slippe trekket 1. februar 2027, må oppsigelsen være inne senest 31. januar 2027."}},{"@type":"Question","name":"Hva skjer med YNAB etter at jeg har sagt opp?","acceptedAnswer":{"@type":"Answer","text":"Du beholder tilgangen ut perioden du allerede har betalt for. Deretter stopper trekkene."}},{"@type":"Question","name":"Hvordan sier jeg opp YNAB gjennom Apple?","acceptedAnswer":{"@type":"Answer","text":"Kjøpte du YNAB inne i appen på iPhone, er det Apple som tar betalt. Gå til Innstillinger → navnet ditt øverst → Abonnementer → YNAB → Avslutt abonnement, senest dagen før fornyelsen. Står YNAB ikke der, betaler du direkte og må si opp hos YNAB."}},{"@type":"Question","name":"Hvordan kontakter jeg YNAB for å si opp?","acceptedAnswer":{"@type":"Answer","text":"Du kan nå YNAB på e-post support@ynab.com. Be om skriftlig bekreftelse på oppsigelsen."}},{"@type":"Question","name":"Hvordan vet jeg at YNAB faktisk er avsluttet?","acceptedAnswer":{"@type":"Answer","text":"Ta vare på bekreftelsen du får på e-post, eller ta et skjermbilde av at abonnementet står som avsluttet. Sjekk deretter at det ikke kommer et nytt trekk fra YNAB på kontoutskriften etter at oppsigelsen skal ha fått virkning."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hvor lang oppsigelsestid har YNAB?","acceptedAnswer":{"@type":"Answer","text":"Ingen oppsigelsestid. Du beholder tilgangen ut fakturasyklusen."}},{"@type":"Question","name":"Kan jeg si opp YNAB når som helst?","acceptedAnswer":{"@type":"Answer","text":"Ja. Du kan si opp når som helst, senest dagen før neste trekk, og beholder tilgangen ut perioden du har betalt for. Har du bindingstid, gjelder dette: Månedsplanen refunderes ikke. Årsplanen kan gi «a prorated refund for the remaining time» hvis du sletter kontoen etter den 34 dager lange gratisperioden – men bare ved kjøp direkte fra YNAB, ikke via App Store."}},{"@type":"Question","name":"Når må jeg si opp YNAB for å slippe neste trekk?","acceptedAnswer":{"@type":"Answer","text":"Vil du slippe trekket 1. april 2027, må oppsigelsen være inne senest 31. mars 2027."}},{"@type":"Question","name":"Hva skjer med YNAB etter at jeg har sagt opp?","acceptedAnswer":{"@type":"Answer","text":"Du beholder tilgangen ut perioden du allerede har betalt for. Deretter stopper trekkene."}},{"@type":"Question","name":"Hvordan sier jeg opp YNAB gjennom Apple?","acceptedAnswer":{"@type":"Answer","text":"Kjøpte du YNAB inne i appen på iPhone, er det Apple som tar betalt. Gå til Innstillinger → navnet ditt øverst → Abonnementer → YNAB → Avslutt abonnement, senest dagen før fornyelsen. Står YNAB ikke der, betaler du direkte og må si opp hos YNAB."}},{"@type":"Question","name":"Hvordan kontakter jeg YNAB for å si opp?","acceptedAnswer":{"@type":"Answer","text":"Du kan nå YNAB på e-post support@ynab.com. Be om skriftlig bekreftelse på oppsigelsen."}},{"@type":"Question","name":"Hvordan vet jeg at YNAB faktisk er avsluttet?","acceptedAnswer":{"@type":"Answer","text":"Ta vare på bekreftelsen du får på e-post, eller ta et skjermbilde av at abonnementet står som avsluttet. Sjekk deretter at det ikke kommer et nytt trekk fra YNAB på kontoutskriften etter at oppsigelsen skal ha fått virkning."}},{"@type":"Question","name":"Hva koster YNAB?","acceptedAnswer":{"@type":"Answer","text":"YNAB koster ca. 176 kr i måneden. Prisene er kontrollert 8. oktober 2026 hos YNAB."}}]}</script>
   <section class="cta">
     <h2>Hold oversikt med TrekkSjekk</h2>
     <p>Samle abonnementene dine og få varsel før fristen går ut – ikke bare før trekket. Ingen bankinnlogging.</p>
@@ -192,11 +240,11 @@ tr[hidden], section[hidden] { display: none; }
 
   <section class="related">
     <h2>Andre guider i annet</h2>
-    <ul><li><a href="/si-opp/windfinder/"><img class="logo" src="/bilder/logoer/windfinder.com.png" alt="" width="24" height="24" loading="lazy">Slik sier du opp Windfinder</a></li><li><a href="/si-opp/windy-com/"><img class="logo" src="/bilder/logoer/windy.com.png" alt="" width="24" height="24" loading="lazy">Slik sier du opp Windy.com</a></li><li><a href="/si-opp/x-premium/"><img class="logo" src="/bilder/logoer/x.com.png" alt="" width="24" height="24" loading="lazy">Slik sier du opp X Premium</a></li></ul>
+    <ul><li><a href="/si-opp/windfinder/"><img class="logo" src="/bilder/logoer/windfinder.com.png" alt="" width="24" height="24" loading="lazy">Slik sier du opp Windfinder</a></li><li><a href="/si-opp/windy-com/"><img class="logo" src="/bilder/logoer/windy.com.png" alt="" width="24" height="24" loading="lazy">Slik sier du opp Windy.com</a></li><li><a href="/si-opp/x-premium/"><img class="logo" src="/bilder/logoer/x.com.png" alt="" width="24" height="24" loading="lazy">Slik sier du opp X Premium</a></li><li><a href="/si-opp/yousician/"><span class="logo bokstav" style="background:#6C63FF;width:24px;height:24px" aria-hidden="true">Y</span>Slik sier du opp Yousician</a></li><li><a href="/si-opp/yubo/"><span class="logo bokstav" style="background:#6C63FF;width:24px;height:24px" aria-hidden="true">Y</span>Slik sier du opp Yubo</a></li></ul>
   </section>
 
   <footer>
-    <a href="/">TrekkSjekk</a> · <a href="/si-opp/">Alle oppsigelsesguider</a> · <a href="/om.html">Om</a> · <a href="/personvern.html">Personvern</a> · Oppdatert 16. oktober 2026
+    <a href="/">TrekkSjekk</a> · <a href="/si-opp/">Alle oppsigelsesguider</a> · <a href="/priser/">Priser</a> · <a href="/studentrabatt/">Studentrabatt</a> · <a href="/om.html">Om</a> · <a href="/personvern.html">Personvern</a> · Oppdatert 30. desember 2026
   </footer>
 </div>
 </body>
